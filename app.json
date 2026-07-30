@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "DL's Metro",
+    "slug": "dls-metro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.dlsmetro.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.dlsmetro.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Your live location is shared with dispatch and customers while you are online or carrying a delivery."
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your live location is shared with dispatch and customers while you are online or carrying a delivery."
+        }
+      ]
+    ]
+  }
+}

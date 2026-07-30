@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Metro / RN
+.metro-health-check*
+*.jsbundle
+
+# Build output (native shells are owned by the super app)
+android/
+ios/
+build/
+dist/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Env
+.env
+.env.*
